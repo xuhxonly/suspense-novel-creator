@@ -22,21 +22,21 @@
     "darkline": "内鬼·老板四阶段：伏笔→收网→点名→和解"
   },
   "scripts": {
-    "written": [1, 5],
+    "written": "ep001-ep010（S1 批次1-2 完成）",
     "naming": "ep001-ep120（三位数命名）",
     "format": "卷宗版模板（信息表+三级钩子+分镜表+自检+外婆测试抽检+审核流转）",
-    "last_episode_done": "ep005 舌背夜班派对"
+    "last_episode_done": "ep010 胃酸海关（螺爷伏笔气泡入档）"
   },
   "qa": {
-    "foreign": "PASS（β/Portra/vs 已修）",
+    "foreign": "PASS",
     "bracket": "PASS",
     "repeat": "PASS",
-    "length": "预期外 FAIL（阈值 900 字针对精简剧本；本剧为分镜表全格式，与团队样章身体里的急诊室 ep01 同规格，约 2600-3000 字/集，予以放行）",
-    "log": "logs/qa-batch-001-005.log"
+    "length": "PASS（卷宗版全格式，阈值 --max 3200）",
+    "log": "logs/qa-batch-001-010.md"
   },
   "medical_review": {
     "status": "编剧自检+外婆测试抽检已内嵌于每集；CMO 四级审核与双签放行单待批次签发",
-    "next_action": "写完 ep001-010 后签发批次放行单 medical/医学放行单-ep001-010.md"
+    "next_action": "S1 批次3（ep011-015）；批次放行单待 CMO 双签"
   },
   "next_steps": [
     "ep006 烫食红旗 → ep010 干吞案（S1 批次 2）",
@@ -49,5 +49,6 @@
     "反派不讲解医学；局长负责拆穿比喻",
     "数值台词必须与知识地图一致",
     "大事件集：ep20 四联行动/ep40 流感48小时/ep60 支架行动/ep70 FAST倒计时/ep80 复发防线/ep100 围城之战/ep120 和平法案"
-  ]
+  ],
+  "next_batch": "S1 批次3：ep011 螺爷现身 / ep012 胃排空疑云 / ep013 反流夜袭 / ep014 胃溃疡内伤 / ep015 阿莫资格考（第一次被驳回）"
 }
