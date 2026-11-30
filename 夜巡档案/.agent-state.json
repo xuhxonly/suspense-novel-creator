@@ -1,0 +1,52 @@
+{
+  "project": "夜巡档案",
+  "codename": "MAESTRO-120-01",
+  "methodology": "SSS总导演指令方案.md（六步流水线）",
+  "version": "v1.0",
+  "updated": "2026-12-01",
+  "bible": {
+    "status": "v1.0 完成",
+    "assets": [
+      "bible/01-世界观圣经.md（含定位卡）",
+      "bible/02-120集悬案地图.md",
+      "bible/03-单集标准模板.md",
+      "bible/04-口语化对照库.md",
+      "bible/05-SSS质检清单.md"
+    ]
+  },
+  "outline": {
+    "status": "v1.0 完成",
+    "file": "大纲/六季结构化大纲.md",
+    "mainline": "拾遗事务所单元破案：每集一桩都市悬案，谜底朴素",
+    "darkline": "暗线一：织谜人四阶段（符号→谜室→钟楼→真相）；暗线二：裴照的逃避（N-000 十年未启封→ep119 拆封和解）"
+  },
+  "scripts": {
+    "written": "ep001-ep005（S1 批次1 完成：ep001 开所之夜/ep002 电梯下坠悬案/ep003 便利店盯梢悬案/ep004 合租房异动悬案/ep005 镜中人悬案）",
+    "naming": "ep001-ep120（三位数命名，卷宗编号 N-XXX）",
+    "format": "九段式模板（信息表+三级钩子+八列分镜表+视觉检查+13项自检+外婆测试+审核流转）",
+    "last_episode_done": "ep005 镜中人悬案（淡出效应；集间钩直通 ep006 声控灯悬案）"
+  },
+  "qa": {
+    "tool": "/workspace/medical-drama-expert-team/scripts/vcos_qa.py",
+    "params": "--checks foreign,length,bracket,repeat --max 3200",
+    "status": "S1 批次1 全 PASS",
+    "log": "logs/qa-batch-001-005.md（全 PASS）"
+  },
+  "medical_review": {
+    "status": "三级放行制度：事实官+风险审核官+总导演",
+    "next_action": "S1 批次2（ep006-010）；批次放行单待签"
+  },
+  "next_steps": [
+    "S1 批次2：ep006 声控灯 / ep007 水管夜敲 / ep008 对门夜搬 / ep009 床下旧照 / ep010 反锁悬案",
+    "S1 批次3-4 至 ep20 守门人之夜；此后 S2-S6 按地图推进"
+  ],
+  "continuity_locks": [
+    "守卷人旁白开卷格式：卷宗编号 N-XXX",
+    "夜巡三令：无实证不动/涉刑先报警/无白天勘查不动夜场",
+    "反派纪律：不讲解、不演示、不露正脸",
+    "线结符号：ep018 首现，ep033/047/052/078/095 递进",
+    "大事件集：ep20 守门人之夜/ep40 镜像之夜/ep60 末班车之谜/ep80 屏中人/ep100 钟楼之夜/ep120 零点档案",
+    "灯的意象：ep001 开灯→ep120 钟声与灯全剧终"
+  ],
+  "next_batch": "S1 批次2：ep006 声控灯悬案（干扰源蹲守）/ ep007 水管夜敲悬案（水锤效应）/ ep008 对门夜搬悬案（观察边界与报警时机）/ ep009 床下旧照悬案（失物链条）/ ep010 反锁悬案（自动反锁原理）"
+}
