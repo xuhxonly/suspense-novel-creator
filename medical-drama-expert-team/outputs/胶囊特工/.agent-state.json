@@ -1,0 +1,53 @@
+{
+  "project": "胶囊特工",
+  "codename": "CAPSULE-SPY",
+  "team": "medical-drama-expert-team",
+  "version": "v1.0",
+  "updated": "2026-11-30",
+  "bible": {
+    "status": "v1.0 完成",
+    "assets": [
+      "bible/00-创作圣经总纲.md",
+      "bible/01-120集知识地图.md",
+      "bible/02-角色设定卡.md",
+      "bible/03-口语化医学表达对照库.md",
+      "bible/04-每集标准结构模板.md",
+      "bible/05-S++质检清单.md"
+    ]
+  },
+  "outline": {
+    "status": "v1.0 完成",
+    "file": "大纲/六季结构化大纲.md",
+    "mainline": "阿莫特工生涯：入职→中坚→搭档→背叛与救赎→授勋",
+    "darkline": "内鬼·老板四阶段：伏笔→收网→点名→和解"
+  },
+  "scripts": {
+    "written": [1, 5],
+    "naming": "ep001-ep120（三位数命名）",
+    "format": "卷宗版模板（信息表+三级钩子+分镜表+自检+外婆测试抽检+审核流转）",
+    "last_episode_done": "ep005 舌背夜班派对"
+  },
+  "qa": {
+    "foreign": "PASS（β/Portra/vs 已修）",
+    "bracket": "PASS",
+    "repeat": "PASS",
+    "length": "预期外 FAIL（阈值 900 字针对精简剧本；本剧为分镜表全格式，与团队样章身体里的急诊室 ep01 同规格，约 2600-3000 字/集，予以放行）",
+    "log": "logs/qa-batch-001-005.log"
+  },
+  "medical_review": {
+    "status": "编剧自检+外婆测试抽检已内嵌于每集；CMO 四级审核与双签放行单待批次签发",
+    "next_action": "写完 ep001-010 后签发批次放行单 medical/医学放行单-ep001-010.md"
+  },
+  "next_steps": [
+    "ep006 烫食红旗 → ep010 干吞案（S1 批次 2）",
+    "每 10 集跑 vcos_qa 机械质检",
+    "每 10 集签发批次医学放行单"
+  ],
+  "continuity_locks": [
+    "主角阿莫=阿莫西林胶囊，三次资格考 ep15/ep39/ep89",
+    "处方令装置：无令不动是 R4-1 的剧情化",
+    "反派不讲解医学；局长负责拆穿比喻",
+    "数值台词必须与知识地图一致",
+    "大事件集：ep20 四联行动/ep40 流感48小时/ep60 支架行动/ep70 FAST倒计时/ep80 复发防线/ep100 围城之战/ep120 和平法案"
+  ]
+}
