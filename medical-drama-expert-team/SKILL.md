@@ -31,7 +31,7 @@ author: 医疗剧专家团
 
 > **决策铁律**：编剧负责"好看"，顾问负责"不错"，制片人负责"在红果的算法里活下来"。三者冲突时**医学红线一票否决**，其余以数据测试结果裁决。
 
-## 技能清单（6 项）
+## 技能清单（7 项）
 
 | 技能 | 用途 |
 | --- | --- |
@@ -41,6 +41,7 @@ author: 医疗剧专家团
 | `medical-script-writing-skill` | 三转一钩 + 闯入者视角剧本创作 |
 | `medical-risk-review-skill` | L4 风险核查 + 片尾免责 + 放行单 |
 | `hongguo-platform-skill` | 红果平台适配 + 三级钩子 + 数据裁决 |
+| `comic-image-generation-skill` | 漫画图片生成硬标准：真实电影胶片质感（全作品独立创作包适用） |
 
 ## 命令集
 
@@ -62,7 +63,7 @@ author: 医疗剧专家团
 ## 目录职责
 
 1. `agents/`：5 个医疗角色定义
-2. `skills/`：6 项可执行规则
+2. `skills/`：7 项可执行规则
 3. `references/`：方法论（23 号为核心，其余为自包含依赖）
 4. `knowledge/`：组织宪法、Agent-Skill 映射表
 5. `scripts/`：质检脚本（vcos_qa.py，六合一机械质检）

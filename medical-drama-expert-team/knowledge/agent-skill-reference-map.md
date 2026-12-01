@@ -5,7 +5,7 @@
 ## 概览统计
 
 - **Agents**：5 个（一总三核一卫）
-- **Skills**：6 项
+- **Skills**：7 项
 - **References**：10 个（1 核心方法论 + 9 自包含依赖）
 
 ## 完整映射表
@@ -14,11 +14,11 @@
 
 | Agent | Skills | 决策权 | 状态 |
 |-------|--------|--------|------|
-| medical-showrunner | 无（直接读 23, medical-creative-team.md） | 总协调 | ✅ 使用中 |
+| medical-showrunner | comic-image-generation-skill（主责；其余直接读 23, medical-creative-team.md） | 总协调 | ✅ 使用中 |
 | chief-medical-officer | medical-fact-check-skill, medical-redline-skill, medical-expression-skill | **医学红线一票否决** | ✅ 使用中 |
 | medical-script-writer | medical-script-writing-skill, medical-expression-skill | 负责"好看" | ✅ 使用中 |
 | platform-growth-strategist | hongguo-platform-skill | 数据裁决 | ✅ 使用中 |
-| medical-risk-auditor | medical-risk-review-skill, medical-expression-skill | 终审放行 | ✅ 使用中 |
+| medical-risk-auditor | medical-risk-review-skill, medical-expression-skill, comic-image-generation-skill（复核抽检） | 终审放行 | ✅ 使用中 |
 
 ### Skills 使用状态
 
@@ -30,6 +30,7 @@
 | medical-script-writing-skill | medical-script-writer | 00, 03, 14, 23 | ✅ 使用中 |
 | medical-risk-review-skill | medical-risk-auditor | 00, 05, 23 | ✅ 使用中 |
 | hongguo-platform-skill | platform-growth-strategist | 00, 19, 23 | ✅ 使用中 |
+| comic-image-generation-skill | medical-showrunner（主责）, medical-risk-auditor（复核抽检） | 19, 23 | ✅ 使用中 |
 
 ### References 使用状态
 
@@ -42,7 +43,7 @@
 | 04-review-gates.md | 自包含依赖 | 23 | ✅ 使用中 |
 | 05-compliance-boundaries.md | 自包含依赖 | medical-risk-review, 23 | ✅ 使用中 |
 | 14-story-psychology.md | 自包含依赖 | medical-script-writing, 23 | ✅ 使用中 |
-| 19-micro-drama-storyboard-system.md | 自包含依赖 | hongguo-platform | ✅ 使用中 |
+| 19-micro-drama-storyboard-system.md | 自包含依赖 | hongguo-platform, comic-image-generation | ✅ 使用中 |
 | 21-agent-logging-standard.md | 自包含依赖 | 全部 Agent | ✅ 使用中 |
 | index.md | 索引 | references 导航 | ✅ 使用中 |
 
