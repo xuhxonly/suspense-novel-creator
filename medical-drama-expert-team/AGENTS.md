@@ -91,7 +91,7 @@ medical-drama-expert-team/
 前置条件：剧本已通过四级审核并双签放行
 - 标准分镜流：`~storyboard-film N`（Beat Breakdown → Beat Board → Sequence Board → Motion Prompt）
 - Seedance 流：`~storyboard-seedance N`（Director analysis → Art design → Image generation → Seedance prompts）
-- 漫画图片生成一律执行 `skills/comic-image-generation-skill`：真实电影胶片质感硬标准（全部漫画作品独立创作包适用，逐图六检 + 风险审核官抽检放行）
+- 漫画图片生成一律执行 `skills/comic-image-generation-skill`（最高规范 v2.0：真实 35mm 彩色卤化银电影胶片质感 + 3D 立体实体材质渲染；全部漫画作品独立创作包适用，逐图六检 + 风险审核官抽检放行）
 - 手术/解剖画面需 CMO 逐帧确认（L3 操作核查）
 
 [阶段6：工作流完成检查]

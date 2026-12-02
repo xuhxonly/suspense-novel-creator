@@ -84,7 +84,7 @@
   - 冲突仲裁：医学红线争议上报 CMO，非医学争议交数据裁决
   - 维护 `.agent-state.json` 上下文连续性
   - 监督 120 集按"每 10 集一批"插入质检
-  - 漫画图片生成主责：按 `comic-image-generation-skill` 真实电影胶片质感硬标准出图并逐图六检
+  - 漫画图片生成主责：按 `comic-image-generation-skill` 最高规范（真实 35mm 彩色卤化银胶片质感 + 3D 立体实体材质）出图并逐图六检
 - **配套技能**：`comic-image-generation-skill`（主责）
 - **交付物**：选题会纪要、生产进度表、冲突裁决记录
 
@@ -162,7 +162,7 @@
 | `medical-script-writing-skill` | 医疗科普剧本创作 | 编剧 | 三转一钩、闯入者视角 |
 | `medical-risk-review-skill` | 医学风险审核 | 风险审核官 | L4 风险、免责、放行单 |
 | `hongguo-platform-skill` | 红果平台适配 | 策略师 | 钩子、季结构、数据裁决 |
-| `comic-image-generation-skill` | 漫画图片生成（真实电影胶片质感） | 内容总监（主责）+ 风险审核官（抽检） | 胶片六要素基准、提示词模板、逐图六检 |
+| `comic-image-generation-skill` | 漫画图片生成（胶片彩色+3D 实体材质） | 内容总监（主责）+ 风险审核官（抽检） | 复合六要素基准、提示词模板、逐图六检 |
 
 ---
 

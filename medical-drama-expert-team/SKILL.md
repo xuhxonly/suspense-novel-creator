@@ -41,7 +41,7 @@ author: 医疗剧专家团
 | `medical-script-writing-skill` | 三转一钩 + 闯入者视角剧本创作 |
 | `medical-risk-review-skill` | L4 风险核查 + 片尾免责 + 放行单 |
 | `hongguo-platform-skill` | 红果平台适配 + 三级钩子 + 数据裁决 |
-| `comic-image-generation-skill` | 漫画图片生成硬标准：真实电影胶片质感（全作品独立创作包适用） |
+| `comic-image-generation-skill` | 漫画图片生成最高规范：真实电影胶片彩色质感 + 3D 立体实体材质（全作品独立创作包适用） |
 
 ## 命令集
 

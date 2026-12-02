@@ -28,7 +28,7 @@
   },
   "comics": {
     "package": "comics/（独立创作包：characters/boards/covers/logs）",
-    "standard": "skills/comic-image-generation-skill 真实电影胶片质感硬标准",
+    "standard": "skills/comic-image-generation-skill 最高规范 v2.0：真实 35mm 彩色卤化银胶片质感 + 3D 立体实体材质渲染",
     "assets_done": [
       "comics/characters/角色与封面提示词.md（7 角色+5 场景+8 封面海报，基准+负面清单）",
       "comics/boards/分镜漫画生产规范.md（K1-K8 取帧规则+单帧骨架+批次放行）"
