@@ -1,0 +1,54 @@
+{
+  "project": "胶囊特工",
+  "codename": "CAPSULE-SPY",
+  "team": "medical-drama-expert-team",
+  "version": "v1.0",
+  "updated": "2026-11-30",
+  "bible": {
+    "status": "v1.0 完成",
+    "assets": [
+      "bible/00-创作圣经总纲.md",
+      "bible/01-120集知识地图.md",
+      "bible/02-角色设定卡.md",
+      "bible/03-口语化医学表达对照库.md",
+      "bible/04-每集标准结构模板.md",
+      "bible/05-S++质检清单.md"
+    ]
+  },
+  "outline": {
+    "status": "v1.0 完成",
+    "file": "大纲/六季结构化大纲.md",
+    "mainline": "阿莫特工生涯：入职→中坚→搭档→背叛与救赎→授勋",
+    "darkline": "内鬼·老板四阶段：伏笔→收网→点名→和解"
+  },
+  "scripts": {
+    "written": "ep001-ep120 全剧完成（S6 批次4 收官：ep116 戒断终章/ep117 老板的改变/ep118 全生命周期疫苗/ep119 阿莫授勋/ep120 和平法案·全剧终）",
+    "naming": "ep001-ep120（三位数命名）",
+    "format": "卷宗版模板（信息表+三级钩子+分镜表+自检+外婆测试抽检+审核流转）",
+    "last_episode_done": "ep120 和平法案（全剧终：微行动复利五条法案；ep1 入职镜像+老板暗线和解双收束）"
+  },
+  "qa": {
+    "foreign": "PASS",
+    "bracket": "PASS",
+    "repeat": "PASS",
+    "length": "PASS（--max 3200，ep084 高能集精简过线）",
+    "log": "logs/qa-final-001-120.md（全剧 120 集终验全 PASS，含集号连续性）"
+  },
+  "medical_review": {
+    "status": "编剧自检+外婆测试抽检已内嵌于全部 120 集；CMO 四级审核与双签放行单待逐批签发",
+    "next_action": "全剧成稿完毕；待 CMO+风险审核官逐批签发医学放行单"
+  },
+  "next_steps": [
+    "全剧 120 集成稿与机械质检已全部完成",
+    "待办：CMO+风险审核官逐批签发医学放行单（L1-L4）",
+    "待办：如需出版/投拍，按 大事件集 L3 逐帧核查意见执行逐帧审核"
+  ],
+  "continuity_locks": [
+    "主角阿莫=阿莫西林胶囊，三次资格考 ep15/ep39/ep89",
+    "处方令装置：无令不动是 R4-1 的剧情化",
+    "反派不讲解医学；局长负责拆穿比喻",
+    "数值台词必须与知识地图一致",
+    "大事件集：ep20 四联行动/ep40 流感48小时/ep60 支架行动/ep70 FAST倒计时/ep80 复发防线/ep100 围城之战/ep120 和平法案"
+  ],
+  "next_batch": "全剧完成：120/120 集成稿，终验 QA 全 PASS（logs/qa-final-001-120.md）"
+}
