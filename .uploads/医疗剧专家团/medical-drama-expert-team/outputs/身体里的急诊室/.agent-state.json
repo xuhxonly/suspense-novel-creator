@@ -1,0 +1,19 @@
+{
+  "project": "身体里的急诊室",
+  "mode": "medical",
+  "phase": "med-bible",
+  "current_episode": 0,
+  "total_episodes": 120,
+  "seasons": 6,
+  "episodes_per_season": 20,
+  "medical-showrunner": "",
+  "chief-medical-officer": "",
+  "medical-script-writer": "",
+  "platform-growth-strategist": "",
+  "medical-risk-auditor": "",
+  "knowledge-curator": "",
+  "continuity-recorder": "",
+  "storyboard-director": "",
+  "art-designer": "",
+  "_note": "医疗剧专家团 agent 上下文状态。同一集内保持 ID，跨集清空。决策铁律：医学红线一票否决，其余数据裁决。"
+}
