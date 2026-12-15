@@ -1,19 +1,55 @@
 {
   "project": "身体里的急诊室",
-  "mode": "medical",
-  "phase": "med-bible",
-  "current_episode": 0,
+  "codename": "BODY-ER",
+  "team": "medical-drama-expert-team",
+  "version": "v1.1",
+  "updated": "2026-12-15",
+  "phase": "med-write",
+  "current_episode": 20,
   "total_episodes": 120,
   "seasons": 6,
   "episodes_per_season": 20,
-  "medical-showrunner": "",
-  "chief-medical-officer": "",
-  "medical-script-writer": "",
-  "platform-growth-strategist": "",
-  "medical-risk-auditor": "",
-  "knowledge-curator": "",
-  "continuity-recorder": "",
-  "storyboard-director": "",
-  "art-designer": "",
-  "_note": "医疗剧专家团 agent 上下文状态。同一集内保持 ID，跨集清空。决策铁律：医学红线一票否决，其余数据裁决。"
+  "bible": {
+    "status": "v1.0 完成",
+    "assets": [
+      "bible/00-创作圣经总纲.md",
+      "bible/01-120集知识地图.md",
+      "bible/02-角色设定卡.md",
+      "bible/03-口语化医学表达对照库.md",
+      "bible/04-每集标准结构模板.md",
+      "bible/05-S++质检清单.md"
+    ]
+  },
+  "scripts": {
+    "written": "ep001-ep020（S1 全季完成：批次1 馒头/米饭/牛肉/辣椒/冰块/热水；批次2 糖果/致龋菌/药片/阿司匹林/鱼刺；批次3 维C/芹菜/会厌/口水/味觉分子；批次4 大蒜/薄荷糖/硬糖/内窥镜·季末大事件）",
+    "naming": "epNNN-本集标题.md（三位数集号+标题，用户指定命名规则）",
+    "format": "九段式模板（信息表+三级钩子+三转一钩分镜+视觉检查+自检清单+外婆测试+审核流转）",
+    "last_episode_done": "ep020 内窥镜历险记（季末大事件 140 秒，L3 逐帧，回收 ep006/009/011 三伏笔，S1 收官+S2 胃季预告；集间钩直通 ep021 馒头入胃）"
+  },
+  "qa": {
+    "tool": "/workspace/medical-drama-expert-team/scripts/vcos_qa.py",
+    "params": "--checks foreign,length,bracket,repeat --max 3200（大事件 3300）",
+    "note": "foreign 白名单不含截断词（TRPV1 被截为 TRPV）——一律中文术语；半角引号自查（老医:\" 形式，已批量修复 25 处）",
+    "status": "ep001-020 全 PASS",
+    "log": "logs/qa-batch-001-006.md；qa-batch-007-011.md；qa-batch-012-016.md；qa-batch-017-020.md（4 份全 PASS）"
+  },
+  "medical_review": {
+    "status": "四级审核 L1-L4 + 外婆测试 + 双签放行单待逐批签发",
+    "next_action": "S2 批次1（ep021-025 胃季）；批次放行单待签"
+  },
+  "next_steps": [
+    "S2（ep021-040 胃）批次1：ep021 馒头入胃 / ep022 米饭排空 / ep023 牛肉蛋白酶 / ep024 幽门螺杆菌 / ep025 酒精",
+    "S2 批次2-4 至 ep040 胃穿孔手术（季末大事件 L3 逐帧）",
+    "S3（小肠 41-60）-S6 至 ep120；终验 sequence 1-120 + 状态回填"
+  ],
+  "continuity_locks": [
+    "旁白老医：语速慢 15%，关键信息 0.3 秒停顿",
+    "闯入者性格必须绑定真实物理/生物学特性",
+    "第三拍打碎安心是全集命门，知识嵌入转折禁讲课段落",
+    "比喻后必须跟'真实情况是……'对照",
+    "片尾 5 秒提示：本片为科普内容，不构成诊疗建议。如有不适请及时就医。",
+    "大事件集：ep020 内窥镜/ep40 胃穿孔手术/后续按知识地图",
+    "集间钩直通下一集闯入者"
+  ],
+  "next_batch": "S1 批次2：ep007 糖果（伤牙的是喂养的细菌）/ ep008 致龋菌（口腔有军队值班）/ ep009 药片（干吞的元凶）/ ep010 阿司匹林（拆防酸盾牌）/ ep011 鱼刺（立即就医 R2）"
 }
