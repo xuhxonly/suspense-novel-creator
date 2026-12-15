@@ -1,0 +1,58 @@
+{
+  "project": "身体里的王朝",
+  "codename": "王朝",
+  "methodology": "医疗剧专家团 VCOS（~med-bible→select→plan→write→review→release）+ 红果场戏双层结构 v2.0",
+  "origin": "用户四点指令：①网络调研经典剧 ②八维度要素化改编（神仙化/灵兽化/神魔化/都市化/古代化/现代化/古为现用/洋为中用）③优化上传四文件并注入灵魂（情感/微表情/伦理/权谋/派系/阴暗面，合规R4）④按红果流程创作",
+  "version": "v1.0",
+  "updated": "2026-12-15",
+  "research": {
+    "file": "optimizations/经典剧集调研简报.md",
+    "titles": 16,
+    "dna_map": "S1西游闯关/S2甄嬛后宫菌群/S3三国NEI博弈/S4封神免疫神魔/S5权游脑廷权谋/S6绝命毒师癌变黑化"
+  },
+  "matrix": {
+    "file": "optimizations/要素化改编矩阵.md",
+    "high_concept": "身体=王朝：三派共治+菌群后宫+免疫神将；红细胞小满120集走完120天一生；终极反派=每个细胞自己的癌变账本",
+    "spine": "120集≈红细胞120天生命周期，一集一天",
+    "dual_line": "暗线一外景权谋（万重山×祁美凤耗材勾结被林晚联盟程序正义收网）；暗线二宿命（小满寿命倒计时，ep120脾脏荣退）"
+  },
+  "optimized_uploads": [
+    "optimizations/医疗科普剧创作提示词-优化版v2.md（3658字符，新增叙事权谋官/双层叙事规则/经典改编引擎）",
+    "optimizations/医疗科普剧剧本设计脚本-优化版v2.md（2682字符，四步指令链）"
+  ],
+  "bible": {
+    "status": "v1.0 完成（六件+大纲）",
+    "assets": [
+      "bible/00-世界观圣经总纲.md（6227字符）",
+      "bible/01-120集知识地图.md（120行，档-001~档-120）",
+      "bible/02-角色设定卡.md（外景六人+内景七人+反派纪律+行为禁令）",
+      "bible/03-口语化医学表达对照库.md（72条）",
+      "bible/04-单集标准模板.md（红果场戏双层结构医学版）",
+      "bible/05-SSS质检清单.md（机械/叙事/医学/音画四层）",
+      "大纲/六季结构化大纲.md（六季+伏笔表10条+大事件规格）"
+    ]
+  },
+  "scripts": {
+    "written": "ep001-005（批次1，7场/集，场戏四类固定行）",
+    "naming": "epNNN-事件名.md；档案编号档-NNN",
+    "last_episode_done": "ep005 咽喉岔口的活门（海姆立克L3合规，钩直通ep006贲门关漏水）"
+  },
+  "qa": {
+    "tool": "/workspace/medical-drama-expert-team/scripts/vcos_qa.py",
+    "params": "--checks foreign,length,bracket,repeat --max 3200（仅ep120 3300）",
+    "status": "批次1 PASS：5文件 0 FAIL（2923-3097字符）",
+    "log": "logs/qa-batch-001-005.md"
+  },
+  "review": {
+    "status": "编剧自检+机械QA双过；L1-L4四级审核与CMO双签放行单待真人审核官（medical/医学放行单-epN.md 未签）",
+    "next_action": "批次2 ep006-010（贲门关漏水起）→ 每集补 ~med-review 双签 → 每10集 ~med-qa"
+  },
+  "compliance_locks": [
+    "R1医学事实一票否决；比喻必跟'真实情况是……'",
+    "R2片尾5秒固定提示：本片为剧情演绎，医学内容仅供科普，身体不适请及时就医。",
+    "R4权谋合规：勾结必败、程序正义；权色转写为权与情张力，禁交易情节",
+    "R5拟人可回译：体内拟人须能还原真实生理学",
+    "集间钩=下一集开卷台词原文直通；ep120全剧终以主题句收束"
+  ],
+  "next_batch": "批次2：ep006 贲门关漏水（胃食管反流）/ ep007-010 按 bible/01 地图 S1 第7-11行执行"
+}
