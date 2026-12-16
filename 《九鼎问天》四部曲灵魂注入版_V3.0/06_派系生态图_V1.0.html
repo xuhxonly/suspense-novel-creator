@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>《九鼎问天》三界派系生态图 V1.0</title>
+<style>
+:root {
+  color-scheme: light;
+  --surface: #F7F7F8;
+  --surface-muted: #EFEFF2;
+  --text: #171717;
+  --text-muted: #52525B;
+  --border: rgba(23, 23, 23, 0.12);
+  --brand: #4B3FE3;
+  --brand-soft: #F2F7FF;
+  --brand-soft-strong: #E5EAFF;
+  --brand-text: #1A1759;
+  --chart-series-1: #3C2ECA;
+  --chart-series-2: #A9AEFF;
+  --radius: 8px;
+  --radius-card: 12px;
+  --spacer-8: 8px;
+  --spacer-12: 12px;
+  --spacer-16: 16px;
+  --spacer-20: 20px;
+  --spacer-24: 24px;
+  --font-sans: "SF Pro Text", "PingFang SC", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-strong: 600;
+  --text-caption: 12px/18px;
+  --text-body: 14px/20px;
+  --text-title: 16px/24px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --surface: #171717;
+    --surface-muted: #262626;
+    --text: #E5E5E5;
+    --text-muted: #A1A1AA;
+    --border: rgba(229, 229, 229, 0.12);
+    --brand: #6054F1;
+    --brand-soft: #1A1759;
+    --brand-soft-strong: #3C2ECA;
+    --brand-text: #CFD8FF;
+    --chart-series-1: #4B3FE3;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: var(--spacer-24);
+  background: var(--surface);
+  color: var(--text);
+  font: var(--weight-regular) var(--text-body) var(--font-sans);
+}
+.page { max-width: 920px; margin: 0 auto; }
+h1 { font: var(--weight-strong) var(--text-title) var(--font-sans); margin: 0 0 var(--spacer-8); }
+.meta { color: var(--text-muted); font-size: var(--text-caption); margin-bottom: var(--spacer-20); }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  padding: var(--spacer-20);
+  margin-bottom: var(--spacer-24);
+}
+.card h2 { font: var(--weight-medium) var(--text-title) var(--font-sans); margin: 0 0 var(--spacer-12); }
+table { width: 100%; border-collapse: collapse; font-size: var(--text-caption); }
+th, td { text-align: left; padding: var(--spacer-8) var(--spacer-12); border-bottom: 1px solid var(--border); vertical-align: top; }
+th { color: var(--text-muted); font-weight: var(--weight-medium); white-space: nowrap; }
+td.k { color: var(--text); font-weight: var(--weight-medium); white-space: nowrap; }
+.note { color: var(--text-muted); font-size: var(--text-caption); line-height: 1.6; }
+svg { width: 100%; height: auto; display: block; }
+.t { fill: var(--text); font: var(--weight-regular) var(--text-body) var(--font-sans); }
+.th { fill: var(--text); font: var(--weight-medium) var(--text-body) var(--font-sans); }
+.ts { fill: var(--text-muted); font: var(--weight-regular) var(--text-caption) var(--font-sans); }
+.tbrand { fill: var(--brand-text); font: var(--weight-medium) var(--text-body) var(--font-sans); }
+.tsbrand { fill: var(--brand); font: var(--weight-regular) var(--text-caption) var(--font-sans); }
+.contain { fill: none; stroke: var(--border); stroke-dasharray: 5 4; stroke-width: 1.2; }
+.chip { fill: var(--surface-muted); stroke: var(--border); }
+.chipB { fill: var(--brand-soft); stroke: var(--brand); stroke-width: 1.6; }
+.flowB { stroke: var(--brand); stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.flowS { stroke: var(--chart-series-2); stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.covenant { stroke: var(--text-muted); stroke-width: 1.5; fill: none; stroke-dasharray: 5 4; stroke-linecap: round; }
+.arrm { stroke: var(--text-muted); stroke-width: 1.5; fill: none; stroke-linecap: round; }
+.caps { fill: var(--surface); stroke: var(--border); }
+.capsText { fill: var(--text); font: var(--weight-regular) var(--text-caption) var(--font-sans); }
+</style>
+</head>
+<body>
+<div class="page">
+  <h1>《九鼎问天》三界派系生态图</h1>
+  <div class="meta">V1.0 ｜ 法源：总纲 V3.0 裁定G／H ｜ 配套：01体系全解 · 派系生态与生意经、05人物灵魂卡模板</div>
+
+  <div class="card">
+    <h2>派系关系与权谋暗流</h2>
+    <svg viewBox="0 0 720 456" role="img" aria-label="三界派系生态图">
+      <defs>
+        <marker id="mB" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1 L7 4 L1 7 Z" fill="var(--brand)"/></marker>
+        <marker id="mS" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1 L7 4 L1 7 Z" fill="var(--chart-series-2)"/></marker>
+        <marker id="mM" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1 L7 4 L1 7 Z" fill="var(--text-muted)"/></marker>
+      </defs>
+
+      <text class="th" x="40" y="26">三界派系生态 · 权谋暗流</text>
+
+      <!-- 天庭容器 -->
+      <rect class="contain" x="40" y="44" width="640" height="110" rx="12"/>
+      <text class="ts" x="52" y="66">天庭 · 四党（庙堂）</text>
+      <g>
+        <rect class="chipB" x="52" y="76" width="142" height="64" rx="8"/>
+        <text class="tbrand" x="64" y="100">帝党</text>
+        <text class="tsbrand" x="64" y="122">查案 · 禁军 · 天机阁</text>
+      </g>
+      <g>
+        <rect class="chip" x="210" y="76" width="142" height="64" rx="8"/>
+        <text class="th" x="222" y="100">宗室党</text>
+        <text class="ts" x="222" y="122">舆情 · 旧部 · 凤袍钱</text>
+      </g>
+      <g>
+        <rect class="chip" x="368" y="76" width="142" height="64" rx="8"/>
+        <text class="th" x="380" y="100">相党</text>
+        <text class="ts" x="380" y="122">把柄 · 美婢耳目</text>
+      </g>
+      <g>
+        <rect class="chip" x="526" y="76" width="142" height="64" rx="8"/>
+        <text class="th" x="538" y="100">清流言官</text>
+        <text class="ts" x="538" y="122">被三方轮流喂养</text>
+      </g>
+
+      <!-- 幽冥容器 -->
+      <rect class="contain" x="40" y="224" width="260" height="140" rx="12"/>
+      <text class="ts" x="52" y="246">幽冥 · 两系</text>
+      <g>
+        <rect class="chip" x="52" y="254" width="236" height="44" rx="8"/>
+        <text class="th" x="64" y="272">昊衍旧系</text>
+        <text class="ts" x="64" y="290">三十年布局 · 圆寂也是棋</text>
+      </g>
+      <g>
+        <rect class="chip" x="52" y="306" width="236" height="44" rx="8"/>
+        <text class="th" x="64" y="324">轮回新贵</text>
+        <text class="ts" x="64" y="342">军令与公义 · 掌轮回</text>
+      </g>
+
+      <!-- 江湖容器 -->
+      <rect class="contain" x="340" y="224" width="340" height="192" rx="12"/>
+      <text class="ts" x="348" y="246">江湖 · 五脉</text>
+      <g>
+        <rect class="chip" x="352" y="254" width="152" height="44" rx="8"/>
+        <text class="th" x="364" y="272">迎春楼</text>
+        <text class="ts" x="364" y="290">卖消息不卖身</text>
+      </g>
+      <g>
+        <rect class="chip" x="516" y="254" width="152" height="44" rx="8"/>
+        <text class="th" x="528" y="272">佟记皇商</text>
+        <text class="ts" x="528" y="290">供办 · 两本账</text>
+      </g>
+      <g>
+        <rect class="chip" x="352" y="306" width="152" height="44" rx="8"/>
+        <text class="th" x="364" y="324">五毒教</text>
+        <text class="ts" x="364" y="342">毒材双价目</text>
+      </g>
+      <g>
+        <rect class="chip" x="516" y="306" width="152" height="44" rx="8"/>
+        <text class="th" x="528" y="324">佛门双寺</text>
+        <text class="ts" x="528" y="342">香火内外册</text>
+      </g>
+      <g>
+        <rect class="chip" x="352" y="358" width="152" height="44" rx="8"/>
+        <text class="th" x="364" y="376">杀手行</text>
+        <text class="ts" x="364" y="394">契约三规矩</text>
+      </g>
+
+      <!-- 连线：情报（品牌主线） -->
+      <path class="flowB" d="M428 254 L428 140" marker-end="url(#mB)"/>
+      <!-- 连线：供办暗账 -->
+      <path class="flowS" d="M516 276 L510 276 L510 196 L445 196 L445 140" marker-end="url(#mS)"/>
+      <!-- 连线：杀手脏单 -->
+      <path class="flowS" d="M352 380 L324 380 L324 140" marker-end="url(#mS)"/>
+      <!-- 连线：三权分立（盟约） -->
+      <path class="covenant" d="M170 154 L170 224" marker-end="url(#mM)"/>
+      <!-- 连线：幽冥权柄交接 -->
+      <path class="arrm" d="M170 298 L170 306" marker-end="url(#mM)"/>
+
+      <!-- 连线标签 -->
+      <g>
+        <rect class="caps" x="436" y="206" width="36" height="14" rx="7"/>
+        <text class="capsText" x="443" y="217">情报</text>
+      </g>
+      <g>
+        <rect class="caps" x="518" y="206" width="40" height="14" rx="7"/>
+        <text class="capsText" x="524" y="217">暗账</text>
+      </g>
+      <g>
+        <rect class="caps" x="284" y="200" width="36" height="14" rx="7"/>
+        <text class="capsText" x="291" y="211">脏单</text>
+      </g>
+      <g>
+        <rect class="caps" x="178" y="162" width="60" height="14" rx="7"/>
+        <text class="capsText" x="184" y="173">三权分立</text>
+      </g>
+
+      <!-- 图例 -->
+      <g>
+        <path class="flowB" d="M52 434 L84 434"/>
+        <text class="ts" x="92" y="438">利益暗流 · 情报</text>
+        <path class="flowS" d="M240 434 L272 434"/>
+        <text class="ts" x="280" y="438">利益暗流 · 暗账／脏单</text>
+        <path class="covenant" d="M452 434 L484 434"/>
+        <text class="ts" x="492" y="438">盟约 · 权柄交接</text>
+      </g>
+    </svg>
+    <p class="note">读法：帝党（紫框）是全盘的轴心——江湖五脉给它供血（情报、供办、脏单），宗室党与相党在庙堂内与之缠斗，清流言官被三方轮流喂养；幽冥以「三权分立」之约与天庭分权，权柄由昊衍旧系交予轮回新贵。每条连线都是裁定H的一条暗线，结局一律走「曝光→清算→立规」。</p>
+  </div>
+
+  <div class="card">
+    <h2>派系总表（钱、权、维系、阴暗面）</h2>
+    <table>
+      <tr><th>派系／脉</th><th>头面人物</th><th>核心利益</th><th>钱从哪来</th><th>权从哪来</th><th>维系手段</th><th>阴暗面</th><th>收束</th></tr>
+      <tr><td class="k">帝党</td><td>昊历、玄素、凌虚子、韦公公遗泽</td><td>天命与秩序</td><td>国库正供</td><td>查案＋禁军＋天机垄断</td><td>情报制衡、军令</td><td>帝王心术、默许构陷（自纠）</td><td>禁构陷诏</td></tr>
+      <tr><td class="k">宗室党</td><td>昊玦、昊垣、昊瑄、姒氏旧仆</td><td>复辟与血缘特权</td><td>凤袍钱袋子</td><td>旧部与名分</td><td>串旧情、递签文</td><td>造谣揭帖、暗中接济</td><td>揭帖案清算</td></tr>
+      <tr><td class="k">相党</td><td>玄冥子、赤阳子、紫微星君</td><td>位子</td><td>朝政流程寻租</td><td>把柄册＋美婢耳目</td><td>联名逼宫</td><td>权色驭人、构陷</td><td>贬凡／形神俱灭</td></tr>
+      <tr><td class="k">清流言官</td><td>御史台</td><td>名声</td><td>「润笔」</td><td>弹章</td><td>舆论</td><td>被三方轮流喂养</td><td>立规约束</td></tr>
+      <tr><td class="k">昊衍旧系</td><td>昊衍元神、枉死城旧吏</td><td>幽冥独立</td><td>香火、祭祀</td><td>轮回之权</td><td>偈语式条款、布局</td><td>把所有人当棋子</td><td>真心托付玄素</td></tr>
+      <tr><td class="k">轮回新贵</td><td>玄素、幽冥司兵马</td><td>公义</td><td>幽冥司正供</td><td>军令与轮值</td><td>军规、抚恤</td><td>越权用刑（自罚）</td><td>执掌轮回</td></tr>
+      <tr><td class="k">迎春楼</td><td>玉笙</td><td>情报网</td><td>消息价目（死讯免费）</td><td>信息垄断</td><td>规矩三条</td><td>「消息无罪」的自我开脱</td><td>散楼白散消息</td></tr>
+      <tr><td class="k">佟记皇商</td><td>佟国纲／佟孝维</td><td>供办垄断</td><td>明账供办＋暗账回扣</td><td>官商勾结</td><td>验官串通</td><td>以次充好、囤积居奇</td><td>两本账案→供办官验新规</td></tr>
+      <tr><td class="k">五毒教</td><td>苏合香＋蓝蜈／金蝎／绿蛛</td><td>毒材生意</td><td>毒材市价＋解药双价目</td><td>毒即是权</td><td>毒不沾孩童恩人</td><td>发难财、弑师合谋</td><td>毒市新规</td></tr>
+      <tr><td class="k">佛门双寺</td><td>苦禅（清凉寺）／巴汉格隆（大觉寺）</td><td>护卷／香火</td><td>香火内外两册</td><td>人心</td><td>佛前不谎</td><td>借佛敛财</td><td>交账面壁三年</td></tr>
+      <tr><td class="k">杀手行</td><td>雪无痕旧制</td><td>契约信誉</td><td>买命钱</td><td>武力</td><td>收钱必办事、不接孩童单</td><td>接过脏单</td><td>坦白换封</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>三暗线走向（裁定H）</h2>
+    <table>
+      <tr><th>暗线</th><th>归墟篇</th><th>盘古篇</th><th>开天篇</th><th>收束三步</th></tr>
+      <tr><td class="k">官商线</td><td>佟记两本账案：起于第16—20集，佟国纲交账削俸（51—60），收网立规（116—120）</td><td>佟孝维囤积（6—10起），侄辈反水举报、叔侄一夜白头（191—195）</td><td>末日囤积血本无归（91—95，余波）</td><td>曝光→清算→「供办官验新规」</td></tr>
+      <tr><td class="k">情报权色线</td><td>玉笙买信（21—25）→白送线索、散卖身契（96—100）</td><td>玄冥子八歌姬耳目＋把柄三册（86—90）；苏合香阴阳生意被拒（146—150）</td><td>玉笙散楼「山河无恙」（96—100）</td><td>规矩兑现→情义收束</td></tr>
+      <tr><td class="k">舆情线</td><td>东宫余党揭帖＋昊历火盆（36—40）</td><td>妖言驱魔骗局（1—10）；禁构陷诏（166—170）</td><td>告密箱之焚（186—190）；安大人流放（221—225）</td><td>曝光→清算→立规</td></tr>
+      <tr><td class="k">公德线</td><td>毒市新规、雪莲义诊</td><td>天机三免、巴汉格隆面壁三年</td><td>义仓平价、私刑判例、碑前规矩、天机不推仪</td><td>人物付代价成就公德</td></tr>
+    </table>
+    <p class="note">使用说明：本图与《05 人物灵魂卡模板》配套使用——先在本图上为角色定位派系坐标（钱、权、维系、阴暗面四栏），再按灵魂卡模板建卡；每写一卷，回看本图核对「谁在暗中抽水」。</p>
+  </div>
+</div>
+</body>
+</html>
